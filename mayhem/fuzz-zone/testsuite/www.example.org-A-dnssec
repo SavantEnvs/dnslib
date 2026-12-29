@@ -1,0 +1,2 @@
+www.example.org.        9872    IN      A       93.184.216.34
+www.example.org.        9872    IN      RRSIG   A 8 3 86400 20190408084509 20190318051732 27745 example.org. kGyXcsQg6hNHfXD3wcVLR0Vs2RyoNSlfccPn2J2zvyLygg8Eo9jy8EnuTsppfCEghDYuWL6VrVg+D77P7XzcNkbrP739fhyY+IILxIx6uCGdOWn0hsDPqYr46c4nyfpeoMLatPIP9a6fC/LdU1YW0DAHppKf/QeJhs44/0wn0PA=

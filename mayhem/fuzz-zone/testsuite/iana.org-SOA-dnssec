@@ -1,0 +1,2 @@
+iana.org.               3535    IN      SOA     sns.dns.icann.org. noc.dns.icann.org. 2018113302 7200 3600 1209600 3600
+iana.org.               3535    IN      RRSIG   SOA 8 2 3600 20190413192822 20190323211709 14223 iana.org. aX8VRn+4WvKx3EWfgEEGoNlC/YQPxlkEoGGGmXpDkTAt1tduH45LgrN3EHnzhZJqnOisjxUlg03oi5pHnm/tHkxoSD2rs4uiqRNGkBM11WTKZvsnk+MzyK/4+VF2quosabzDXJdgsvgnsSy9PqV1tEnIh9H2qNiKYwnM/TNzZxY=

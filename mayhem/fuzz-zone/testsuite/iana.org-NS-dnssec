@@ -1,0 +1,5 @@
+iana.org.               7096    IN      NS      a.iana-servers.net.
+iana.org.               7096    IN      NS      b.iana-servers.net.
+iana.org.               7096    IN      NS      c.iana-servers.net.
+iana.org.               7096    IN      NS      ns.icann.org.
+iana.org.               7096    IN      RRSIG   NS 8 2 86400 20190411084041 20190321031709 14223 iana.org. DkXSdwsmqRxNAMhfoWOLHGt+TGsW0oiSdrHUJjETp+3zJ577/for99MUGI4SxR/cF6Lp+jNdCNtMXWMoHd5DQKX+KPH087vBjDkS/lLnFGfPKlntly5jYH0nbQqHqnUMXJ2xmJ/zA/wxyQASOzfwci40xqnsLE+mxL8FGNzIhUU=

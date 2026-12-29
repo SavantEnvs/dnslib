@@ -1,0 +1,3 @@
+iana.org.               86326   IN      TXT     "MS=ms22660639"
+iana.org.               86326   IN      TXT     "v=spf1 redirect=icann.org"
+iana.org.               86326   IN      TXT     "google-site-verification=iIqTTcUxND4wZOeVe5Ho728rH3JOSDnssYsYJ7pUtQQ"

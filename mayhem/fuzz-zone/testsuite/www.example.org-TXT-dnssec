@@ -1,0 +1,2 @@
+www.example.org.        86400   IN      TXT     "v=spf1 -all"
+www.example.org.        86400   IN      RRSIG   TXT 8 3 86400 20190409020907 20190319011732 27745 example.org. C6gtcu+lZKjYtlbIMmfhg/dHmvpAmDd3132O9mIUn/BSQMwxtFTlyftYnLlQBLy1ouw8afJfESWy5WQQpK6ndsh/QnePy1pgt3byeMsL8jMwwzYKOEHiDHCMRa9wDcynH+bWbK+/1CcZp62aNCUe08ZfIZS4MD8iemv2kAL1c38=

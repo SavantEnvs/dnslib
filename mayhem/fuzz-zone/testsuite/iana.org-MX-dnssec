@@ -1,0 +1,5 @@
+iana.org.               3534    IN      MX      10 pechora1.icann.org.
+iana.org.               3534    IN      MX      10 pechora2.icann.org.
+iana.org.               3534    IN      MX      10 pechora6.icann.org.
+iana.org.               3534    IN      MX      10 pechora8.icann.org.
+iana.org.               3534    IN      RRSIG   MX 8 2 3600 20190413114643 20190323111709 14223 iana.org. W0AcyjNDAHMEVGSHxNH4MBaQNM+POuo/gVNoead2/xCe/YbxtabIfTtGe34Yac3W1tiCN8Ma537Bw1e+CHDjX22yIl8+abPiZDWl5aKuT5HStRcGiPJr1E/4MPPH2zsC6x4slAHDIc0ZcqlweHuoWSt0Yc/FhGuu0Rbn0g/Y0oE=

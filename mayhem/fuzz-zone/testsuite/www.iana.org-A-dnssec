@@ -1,0 +1,4 @@
+www.iana.org.           3090    IN      CNAME   ianawww.vip.icann.org.
+www.iana.org.           3090    IN      RRSIG   CNAME 8 3 3600 20190412195152 20190322211709 14223 iana.org. oNConfYQrfbT03NaDRSDJ9vpOCdTCGfvwIAEs9RGqtWfDS2s01ekXKCbi+cr4OdwTAxylAxTJJUkuMsWHk96tTvjITevuFV62KC7MYn9ieAMvanJzgH+6GmKyc1dwcOBYq6SNOs7ko9r1FPXHQ3Wf4qm9u3dvV3rIsUQkjxivT4=
+ianawww.vip.icann.org.  30      IN      A       192.0.32.8
+ianawww.vip.icann.org.  30      IN      RRSIG   A 7 4 30 20190330015108 20190323015108 32579 vip.icann.org. J8kAbifACFobKXCzIdeILEV3vBFklh0tOmf7w7ae2op76XwGPdm7NX7P0V8WLx4ILBQHttpZz/aH1jmeus155xjPOYt8488n0X+9dvIl+Sgo65Bvz0ON6vrLr3VYREFnLDBa5r8y0SMa2/u4D0RDvxSpVKRuZj7y2mjVP6Ma+W8=

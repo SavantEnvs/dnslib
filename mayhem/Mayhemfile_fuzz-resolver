@@ -1,0 +1,7 @@
+project: savantenvs/dnslib
+target: fuzz-resolver
+cmds:
+  - cmd: /mayhem/fuzz-resolver
+    libfuzzer: true
+    max_length: 4096
+    timeout: 10

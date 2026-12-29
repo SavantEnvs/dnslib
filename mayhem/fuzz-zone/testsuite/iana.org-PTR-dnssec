@@ -1,0 +1,4 @@
+iana.org.               3600    IN      SOA     sns.dns.icann.org. noc.dns.icann.org. 2018113300 7200 3600 1209600 3600
+iana.org.               3600    IN      RRSIG   SOA 8 2 3600 20190413152719 20190323151709 14223 iana.org. AjBgPuP1h2nJcYa9fz6cODrIDQZ5Fd4TQ6Oc5ne8/EFq1/MFl2tbAAjlZ1ATtWfaeeTi/fq4n1kXaUy69Ie+6yIsnfw/sSNRyEWzswRNCOu2BUKhFLEucW7dFc31G5Tl0vM2rUQPgb2EW8pSFWbf+QTC3ku/DjTG2Z71+xWLCTo=
+iana.org.               3600    IN      NSEC    api.iana.org. A NS SOA MX TXT AAAA RRSIG NSEC DNSKEY
+iana.org.               3600    IN      RRSIG   NSEC 8 2 3600 20190410135213 20190320231709 14223 iana.org. I7ESskDm/0E/dVZM7XdEMVVM0R2MJDkJHWalZqpxaHx7zDAAQc4n7r1g6joycP4JPFfW9wUAiJqyCltfIKYk7bK1r+oObf67tKiXNjWecE9k0FiQGL3gmQoeIHDcEDruU5BGQjhHVpIVDx8ZUAccE/2KGVHyeNy6grnh75TtX6E=

@@ -1,0 +1,3 @@
+cloudflare.com.         72      IN      A       198.41.215.162
+cloudflare.com.         72      IN      A       198.41.214.162
+cloudflare.com.         72      IN      RRSIG   A 13 2 600 20190325012210 20190322232210 34505 cloudflare.com. J2JmdvNsZy8cAv9XY8hZwKfgwxxVAEr6xAmiVHCVI8ySTuwaEEShy1aqBppjBTcKJ84QvX7utDOD9cNsx9Bevg==

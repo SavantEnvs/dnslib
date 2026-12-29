@@ -1,0 +1,6 @@
+cloudflare.com.         85288   IN      NS      ns5.cloudflare.com.
+cloudflare.com.         85288   IN      NS      ns6.cloudflare.com.
+cloudflare.com.         85288   IN      NS      ns7.cloudflare.com.
+cloudflare.com.         85288   IN      NS      ns3.cloudflare.com.
+cloudflare.com.         85288   IN      NS      ns4.cloudflare.com.
+cloudflare.com.         85288   IN      RRSIG   NS 13 2 86400 20190325011226 20190322231226 34505 cloudflare.com. 29AbyGOFTQKXSFFDMA8L0cErBnICaz52Ravwq1HE9IF8cpvH9yjfaQjvmCqt4IT+RbeEnOckU16f94tEdy1ILA==

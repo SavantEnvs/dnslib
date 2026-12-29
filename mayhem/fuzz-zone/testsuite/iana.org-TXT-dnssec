@@ -1,0 +1,4 @@
+iana.org.               86334   IN      TXT     "MS=ms22660639"
+iana.org.               86334   IN      TXT     "v=spf1 redirect=icann.org"
+iana.org.               86334   IN      TXT     "google-site-verification=iIqTTcUxND4wZOeVe5Ho728rH3JOSDnssYsYJ7pUtQQ"
+iana.org.               86334   IN      RRSIG   TXT 8 2 86400 20190412201515 20190322131709 14223 iana.org. XE55AJzq3NRPpuGpRR8+/QmCBwSiFBrjUb6Kg9PPo2crMqu25GVi7HdoXpWgXLSZKigDB60FjZ/tFymXDpFMJUwMNn9rs8bDU18xAN8V5a6Q8wJF/PyuxCUToXDAAbKwp4T3K+5OiC8xrGJCAy9qe06Ovf73r9G8CStJkuPkJ6U=

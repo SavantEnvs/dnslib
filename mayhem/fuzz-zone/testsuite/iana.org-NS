@@ -1,0 +1,4 @@
+iana.org.               7087    IN      NS      a.iana-servers.net.
+iana.org.               7087    IN      NS      b.iana-servers.net.
+iana.org.               7087    IN      NS      c.iana-servers.net.
+iana.org.               7087    IN      NS      ns.icann.org.

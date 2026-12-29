@@ -1,0 +1,4 @@
+example.org.            2383    IN      SOA     sns.dns.icann.org. noc.dns.icann.org. 2018112873 7200 3600 1209600 3600
+example.org.            2383    IN      RRSIG   SOA 8 2 3600 20190408222822 20190319071732 27745 example.org. MZwPgxfELogLO7/DoxdoPxgbWO4iOjuMRGr4j52PlDLrjWb7+bBiucejC2pBP5l5U0VBkUh//hyYrBtXMKxTj0GlSduICdu0QmZbxUGcTJsbL0UPTgnNzbk8JVib4qSWf/Tk/Uchb7YbYVKfRaJ/IaBm9KFJKrpyru63uVKvPVU=
+www.example.org.        3600    IN      NSEC    example.org. A TXT AAAA RRSIG NSEC
+www.example.org.        3600    IN      RRSIG   NSEC 8 3 3600 20190407225304 20190318031732 27745 example.org. TxxS5qlTie+mYlMakEasAf/CUPz5h9CJL3uFrNszb5XgbPAFl2PRAHe6pRGdrxE8DQzv4VZXQi5wjPttLkiIBDURijYCxief+Oa/+CPut5PfyUlAWBfIhXps3IzeyG+G7vvX/pOxXuLrpNsykA0FLVQ6mMiRTgJZr/OYyrNg6RM=

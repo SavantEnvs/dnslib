@@ -1,0 +1,4 @@
+google.com.             2064    IN      TXT     "v=spf1 include:_spf.google.com ~all"
+google.com.             2064    IN      TXT     "docusign=05958488-4752-4ef2-95eb-aa7ba8a3bd0e"
+google.com.             2064    IN      TXT     "facebook-domain-verification=22rm551cu4k0ab0bxsw536tlds4h95"
+google.com.             2064    IN      TXT     "globalsign-smime-dv=CDYX+XFHUw2wml6/Gb8+59BsH31KzUr6c1l2BPvqKX8="

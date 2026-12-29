@@ -1,0 +1,10 @@
+project: savantenvs/dnslib
+target: fuzz-handler
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-handler/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-handler
+    libfuzzer: true
+    max_length: 65535
+    timeout: 10

@@ -1,0 +1,6 @@
+cloudflare.com.         299     IN      TXT     "google-site-verification=C7thfNeXVahkVhniiqTI1iSVnElKR_kBBtnEHkeGDlo"
+cloudflare.com.         299     IN      TXT     "logmein-verification-code=b3433c86-3823-4808-8a7e-58042469f654"
+cloudflare.com.         299     IN      TXT     "status-page-domain-verification=r14frwljwbxs"
+cloudflare.com.         299     IN      TXT     "MS=ms70274184"
+cloudflare.com.         299     IN      TXT     "facebook-domain-verification=h9mm6zopj6p2po54woa16m5bskm6oo"
+cloudflare.com.         299     IN      TXT     "v=spf1 ip4:199.15.212.0/22 ip4:173.245.48.0/20 include:_spf.google.com include:spf1.mcsv.net include:spf.mandrillapp.com include:mail.zendesk.com  include:stspg-customer.com -all"
